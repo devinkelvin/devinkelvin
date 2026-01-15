@@ -1,19 +1,20 @@
 # Kelvin Ekuhoho
 
 Product Designer • Startup Builder  
-Fintech & Platform Products
+Founder, Lynexa Innovations Ltd
 
-I design and ship digital products that balance **logic, emotion, and execution**.
-My work focuses on turning ideas into usable, scalable products through clear thinking, strong systems, and thoughtful experience design.
+I build and design digital products with a bias toward **execution, scale, and real users**.
+My work sits at the intersection of product strategy, experience design, and early-stage company building.
 
 ---
 
-## What I Do
-- Product & UI/UX design for real-world digital products
-- Idea → MVP execution for startups
+## What I Build
+- Fintech and consumer platforms for emerging markets
+- Idea-to-MVP execution with a focus on validation
+- Products designed for real users, not vanity metrics
+- Products that balance usability, emotion, and operational reality
 - Fintech, mobility, and platform experience design
 - Feature definition and system thinking
-- Close collaboration with developers and cross-functional teams
 
 ---
 
@@ -21,6 +22,8 @@ My work focuses on turning ideas into usable, scalable products through clear th
 
 ### Zengly — Fintech App  
 **Flagship Feature: Vaniti**
+
+Zengly is a consumer fintech platform designed around social, everyday financial behavior, not just transactions.
 
 A digital money-spraying experience inspired by real-life celebrations.  
 Vaniti brings emotion, social expression, and gamification into fintech while preserving trust and usability.
